@@ -1,7 +1,7 @@
 {
- "versionCode": 20,
- "versionName": "1.19",
- "apk": "updates/CamView-20.apk",
- "size": 22202391,
- "notes": "Self-update from GitHub, Pi updates in the background, crash reports."
+ "versionCode": 21,
+ "versionName": "1.20",
+ "apk": "updates/CamView-21.apk",
+ "size": 22218779,
+ "notes": "New: Wall view \u2013 all lenses of all cameras on one screen (\u22ee \u2192 Wall view). Plus a What's new message after updates."
 }
