@@ -1,7 +1,7 @@
 {
- "versionCode": 21,
- "versionName": "1.20",
- "apk": "updates/CamView-21.apk",
- "size": 22218779,
- "notes": "New: Wall view \u2013 all lenses of all cameras on one screen (\u22ee \u2192 Wall view). Plus a What's new message after updates."
+ "versionCode": 22,
+ "versionName": "1.21",
+ "apk": "updates/CamView-22.apk",
+ "size": 22219031,
+ "notes": "New Pi software: the Pi reports temperature, memory and uptime. CamView will ask to update your Pi."
 }
