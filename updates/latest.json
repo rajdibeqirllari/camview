@@ -1,7 +1,7 @@
 {
- "versionCode": 27,
- "versionName": "1.26",
- "apk": "updates/CamView-27.apk",
- "size": 22219795,
- "notes": "Live speed and Wi-Fi bars, Light and Siren buttons, change the camera Wi-Fi, automatic camera clock sync, wall view fix. Includes a Pi update."
+ "versionCode": 28,
+ "versionName": "1.27",
+ "apk": "updates/CamView-28.apk",
+ "size": 22342054,
+ "notes": "Picture-in-picture, home-screen widget, health check notifications, cable cameras shown correctly. Includes a Pi update."
 }
