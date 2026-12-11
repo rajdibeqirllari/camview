@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "1.24",
- "apk": "updates/CamView-25.apk",
+ "versionCode": 26,
+ "versionName": "1.25",
+ "apk": "updates/CamView-26.apk",
  "size": 22219203,
- "notes": "Cameras connect faster and without 'not responding' first. The app stays smooth while a camera connects, and saves a report if it ever freezes."
+ "notes": "Wall view: rotate button for full-screen landscape of all cameras; the wall always fits the screen."
 }
