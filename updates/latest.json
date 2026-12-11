@@ -1,0 +1,7 @@
+{
+ "versionCode": 20,
+ "versionName": "1.19",
+ "apk": "updates/CamView-20.apk",
+ "size": 22202391,
+ "notes": "Self-update from GitHub, Pi updates in the background, crash reports."
+}
