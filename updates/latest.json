@@ -1,7 +1,7 @@
 {
- "versionCode": 28,
- "versionName": "1.27",
- "apk": "updates/CamView-28.apk",
- "size": 22342054,
- "notes": "Picture-in-picture, home-screen widget, health check notifications, cable cameras shown correctly. Includes a Pi update."
+ "versionCode": 29,
+ "versionName": "1.28",
+ "apk": "updates/CamView-29.apk",
+ "size": 22383126,
+ "notes": "Find a moment search, detection zones, thumbnail crash fixed. Includes a Pi update."
 }
