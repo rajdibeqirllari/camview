@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "1.25",
- "apk": "updates/CamView-26.apk",
- "size": 22219203,
- "notes": "Wall view: rotate button for full-screen landscape of all cameras; the wall always fits the screen."
+ "versionCode": 27,
+ "versionName": "1.26",
+ "apk": "updates/CamView-27.apk",
+ "size": 22219795,
+ "notes": "Live speed and Wi-Fi bars, Light and Siren buttons, change the camera Wi-Fi, automatic camera clock sync, wall view fix. Includes a Pi update."
 }
