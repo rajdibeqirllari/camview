@@ -1,7 +1,7 @@
 {
- "versionCode": 22,
- "versionName": "1.21",
- "apk": "updates/CamView-22.apk",
- "size": 22219031,
- "notes": "New Pi software: the Pi reports temperature, memory and uptime. CamView will ask to update your Pi."
+ "versionCode": 23,
+ "versionName": "1.22",
+ "apk": "updates/CamView-23.apk",
+ "size": 22219059,
+ "notes": "Fix: Pi status, temperature/memory and the 'Update the Pi too?' question now work on home Wi-Fi."
 }
