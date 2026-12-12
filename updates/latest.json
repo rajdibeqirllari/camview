@@ -1,7 +1,7 @@
 {
- "versionCode": 29,
- "versionName": "1.28",
- "apk": "updates/CamView-29.apk",
- "size": 22383126,
- "notes": "Find a moment search, detection zones, thumbnail crash fixed. Includes a Pi update."
+ "versionCode": 30,
+ "versionName": "1.29",
+ "apk": "updates/CamView-30.apk",
+ "size": 22400858,
+ "notes": "Timelapse of the day, sound in downloaded clips. Includes a Pi update."
 }
