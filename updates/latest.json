@@ -1,7 +1,7 @@
 {
- "versionCode": 37,
- "versionName": "1.36",
- "apk": "updates/CamView-37.apk",
- "size": 22570259,
- "notes": "Playback: pick several clips and save them, or save a whole day (with movement / without / all) in the background. Detection pictures also for things found before. Update the Pi software afterwards."
+ "versionCode": 38,
+ "versionName": "1.37",
+ "apk": "updates/CamView-38.apk",
+ "size": 22579159,
+ "notes": "Much better animal AI: your Pi now checks every second of each clip, takes a closer look at possible animals (people bending over, shoes, bags and shadows are no longer called cats), and you can teach it: open an animal in Detection pictures and tap Cat / Dog / Not an animal. Clips from the last 3 days are checked again. Update the Pi software afterwards."
 }
