@@ -1,7 +1,7 @@
 {
- "versionCode": 34,
- "versionName": "1.33",
- "apk": "updates/CamView-34.apk",
- "size": 22528266,
- "notes": "Loud noise detection, colour search, activity heatmap, covered/moved camera warning, careful self-healing, weekly report, Quick Settings tiles, settings backup & family phones, security check, SD days left, Android TV"
+ "versionCode": 35,
+ "versionName": "1.34",
+ "apk": "updates/CamView-35.apk",
+ "size": 22535471,
+ "notes": "Watch your cameras on the Samsung TV (or any browser at home) \u2013 a web page on your Pi. Address and PIN: Remote access \u2192 Watch on a TV. Update the Pi software afterwards."
 }
