@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "1.31",
- "apk": "updates/CamView-32.apk",
- "size": 22453298,
- "notes": "Night vision modes, day timeline, who came, bookmarks with Pi copies, odd-hour alerts in the summary, live-only sharing. Includes a Pi update."
+ "versionCode": 33,
+ "versionName": "1.32",
+ "apk": "updates/CamView-33.apk",
+ "size": 22454386,
+ "notes": "Two-lens picture-in-picture, Pi keeps copies of visits with people, stuck Pi-update notification fixed. Includes a Pi update."
 }
