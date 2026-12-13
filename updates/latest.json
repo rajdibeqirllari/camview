@@ -1,7 +1,7 @@
 {
- "versionCode": 31,
- "versionName": "1.30",
- "apk": "updates/CamView-31.apk",
- "size": 22418698,
- "notes": "Daily summary every morning, swipe between cameras in full screen. Includes a Pi update."
+ "versionCode": 32,
+ "versionName": "1.31",
+ "apk": "updates/CamView-32.apk",
+ "size": 22453298,
+ "notes": "Night vision modes, day timeline, who came, bookmarks with Pi copies, odd-hour alerts in the summary, live-only sharing. Includes a Pi update."
 }
