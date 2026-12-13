@@ -1,7 +1,7 @@
 {
- "versionCode": 36,
- "versionName": "1.35",
- "apk": "updates/CamView-36.apk",
- "size": 22553231,
- "notes": "Detection pictures: the real picture of every person, animal and vehicle your Pi finds \u2013 filter (cat, dog, car\u2026) and download with what/where/when. Update the Pi software afterwards."
+ "versionCode": 37,
+ "versionName": "1.36",
+ "apk": "updates/CamView-37.apk",
+ "size": 22570259,
+ "notes": "Playback: pick several clips and save them, or save a whole day (with movement / without / all) in the background. Detection pictures also for things found before. Update the Pi software afterwards."
 }
