@@ -1,7 +1,7 @@
 {
- "versionCode": 33,
- "versionName": "1.32",
- "apk": "updates/CamView-33.apk",
- "size": 22454386,
- "notes": "Two-lens picture-in-picture, Pi keeps copies of visits with people, stuck Pi-update notification fixed. Includes a Pi update."
+ "versionCode": 34,
+ "versionName": "1.33",
+ "apk": "updates/CamView-34.apk",
+ "size": 22528266,
+ "notes": "Loud noise detection, colour search, activity heatmap, covered/moved camera warning, careful self-healing, weekly report, Quick Settings tiles, settings backup & family phones, security check, SD days left, Android TV"
 }
