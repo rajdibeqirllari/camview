@@ -1,7 +1,7 @@
 {
- "versionCode": 39,
- "versionName": "1.38",
- "apk": "updates/CamView-39.apk",
- "size": 22580835,
- "notes": "Your Pi now watches its power supply: if it gets too little power (a common reason for a Pi to switch off), CamView warns you and the AI slows down so the Pi stays on. If the Pi ever switches off by itself, Remote access shows when and why. Update the Pi software afterwards."
+ "versionCode": 40,
+ "versionName": "1.39",
+ "apk": "updates/CamView-40.apk",
+ "size": 22581255,
+ "notes": "The Pi uses much less memory: the animal check and the sound AI are loaded only while they work, then their memory is freed (about 80 MB less most of the time). Less swapping, faster AI. Update the Pi software afterwards."
 }
