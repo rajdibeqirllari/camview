@@ -1,7 +1,7 @@
 {
- "versionCode": 47,
- "versionName": "1.46",
- "apk": "updates/CamView-47.apk",
- "size": 22582851,
- "notes": "1.46: your own Cloudflare tunnel and domain for a fixed, reliable remote address"
+ "versionCode": 48,
+ "versionName": "1.47",
+ "apk": "updates/CamView-48.apk",
+ "size": 22584463,
+ "notes": "1.47: laptop CPU/SSD temperature from LibreHardwareMonitor (Hyper-V), laptop heat limits, quieter AI log"
 }
