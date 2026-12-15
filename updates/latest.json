@@ -1,7 +1,7 @@
 {
- "versionCode": 40,
- "versionName": "1.39",
- "apk": "updates/CamView-40.apk",
- "size": 22581255,
- "notes": "The Pi uses much less memory: the animal check and the sound AI are loaded only while they work, then their memory is freed (about 80 MB less most of the time). Less swapping, faster AI. Update the Pi software afterwards."
+ "versionCode": 41,
+ "versionName": "1.40",
+ "apk": "updates/CamView-41.apk",
+ "size": 22581319,
+ "notes": "1.40: gentler AI on the Pi (every 2 s, 2 cores, rests between clips) - fewer power cuts on weak chargers"
 }
