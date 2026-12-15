@@ -1,7 +1,7 @@
 {
- "versionCode": 45,
- "versionName": "1.44",
- "apk": "updates/CamView-45.apk",
- "size": 22581863,
- "notes": "1.44: camera list always reaches a newly set up Pi/PC server (retries)"
+ "versionCode": 46,
+ "versionName": "1.45",
+ "apk": "updates/CamView-46.apk",
+ "size": 22582099,
+ "notes": "1.45: at home the app talks to the Pi/PC server directly over Wi-Fi (works when Cloudflare's tunnel is down)"
 }
