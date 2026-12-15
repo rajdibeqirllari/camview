@@ -1,7 +1,7 @@
 {
- "versionCode": 42,
- "versionName": "1.41",
- "apk": "updates/CamView-42.apk",
- "size": 22581315,
- "notes": "1.41: notification when the Raspberry Pi turns off or goes offline, and when it's back on"
+ "versionCode": 43,
+ "versionName": "1.42",
+ "apk": "updates/CamView-43.apk",
+ "size": 22581723,
+ "notes": "1.42: Pi software also runs on a PC/laptop (e.g. Hyper-V) and uses its power; Pi unchanged"
 }
