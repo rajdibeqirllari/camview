@@ -1,7 +1,7 @@
 {
- "versionCode": 48,
- "versionName": "1.47",
- "apk": "updates/CamView-48.apk",
- "size": 22584463,
- "notes": "1.47: laptop CPU/SSD temperature from LibreHardwareMonitor (Hyper-V), laptop heat limits, quieter AI log"
+ "versionCode": 49,
+ "versionName": "1.48",
+ "apk": "updates/CamView-49.apk",
+ "size": 22584715,
+ "notes": "1.48: make a new pairing code; code no longer in the log; Pi status refreshes by itself"
 }
