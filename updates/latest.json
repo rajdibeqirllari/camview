@@ -1,7 +1,7 @@
 {
- "versionCode": 44,
- "versionName": "1.43",
- "apk": "updates/CamView-44.apk",
- "size": 22581867,
- "notes": "1.43: bigger, sharper AI model (YOLOX-M) on PC/laptop servers; Pi unchanged"
+ "versionCode": 45,
+ "versionName": "1.44",
+ "apk": "updates/CamView-45.apk",
+ "size": 22581863,
+ "notes": "1.44: camera list always reaches a newly set up Pi/PC server (retries)"
 }
