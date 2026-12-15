@@ -1,7 +1,7 @@
 {
- "versionCode": 46,
- "versionName": "1.45",
- "apk": "updates/CamView-46.apk",
- "size": 22582099,
- "notes": "1.45: at home the app talks to the Pi/PC server directly over Wi-Fi (works when Cloudflare's tunnel is down)"
+ "versionCode": 47,
+ "versionName": "1.46",
+ "apk": "updates/CamView-47.apk",
+ "size": 22582851,
+ "notes": "1.46: your own Cloudflare tunnel and domain for a fixed, reliable remote address"
 }
