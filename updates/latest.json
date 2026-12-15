@@ -1,7 +1,7 @@
 {
- "versionCode": 49,
- "versionName": "1.48",
- "apk": "updates/CamView-49.apk",
- "size": 22584715,
- "notes": "1.48: make a new pairing code; code no longer in the log; Pi status refreshes by itself"
+ "versionCode": 50,
+ "versionName": "1.49",
+ "apk": "updates/CamView-50.apk",
+ "size": 22585007,
+ "notes": "1.49: says server instead of Raspberry Pi; cleaner tunnel log"
 }
