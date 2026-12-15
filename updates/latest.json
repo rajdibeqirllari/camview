@@ -1,7 +1,7 @@
 {
- "versionCode": 41,
- "versionName": "1.40",
- "apk": "updates/CamView-41.apk",
- "size": 22581319,
- "notes": "1.40: gentler AI on the Pi (every 2 s, 2 cores, rests between clips) - fewer power cuts on weak chargers"
+ "versionCode": 42,
+ "versionName": "1.41",
+ "apk": "updates/CamView-42.apk",
+ "size": 22581315,
+ "notes": "1.41: notification when the Raspberry Pi turns off or goes offline, and when it's back on"
 }
