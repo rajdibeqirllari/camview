@@ -1,7 +1,7 @@
 {
- "versionCode": 51,
- "versionName": "1.50",
- "apk": "updates/CamView-51.apk",
- "size": 22585003,
- "notes": "1.50: fix crash in Who came (two lenses, same second)"
+ "versionCode": 52,
+ "versionName": "1.51",
+ "apk": "updates/CamView-52.apk",
+ "size": 22624539,
+ "notes": "1.51: Albanian language (Shqip), switch in the main menu"
 }
