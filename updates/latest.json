@@ -1,7 +1,7 @@
 {
- "versionCode": 50,
- "versionName": "1.49",
- "apk": "updates/CamView-50.apk",
- "size": 22585007,
- "notes": "1.49: says server instead of Raspberry Pi; cleaner tunnel log"
+ "versionCode": 51,
+ "versionName": "1.50",
+ "apk": "updates/CamView-51.apk",
+ "size": 22585003,
+ "notes": "1.50: fix crash in Who came (two lenses, same second)"
 }
