@@ -1,7 +1,7 @@
 {
- "versionCode": 52,
- "versionName": "1.51",
- "apk": "updates/CamView-52.apk",
- "size": 22624539,
- "notes": "1.51: Albanian language (Shqip), switch in the main menu"
+ "versionCode": 53,
+ "versionName": "1.52",
+ "apk": "updates/CamView-53.apk",
+ "size": 22624955,
+ "notes": "1.52: detection pictures load in batches (busy days were 18 MB in one message)"
 }
