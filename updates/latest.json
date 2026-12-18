@@ -1,8 +1,8 @@
 {
- "versionCode": 54,
- "versionName": "1.53",
- "apk": "updates/CamView-54.apk",
- "size": 22625699,
- "notes": "1.53: Albanian everywhere (summaries, reports, labels, colours, alerts) and more natural wording",
- "notes_sq": "1.53: Shqip kudo (p\u00ebrmbledhje, raporte, emra, ngjyra, njoftime) dhe fjal\u00eb m\u00eb t\u00eb natyrshme"
+ "versionCode": 55,
+ "versionName": "1.54",
+ "apk": "updates/CamView-55.apk",
+ "size": 22627415,
+ "notes": "1.54: archive disk \u2013 the server keeps every motion clip; new Archive screen",
+ "notes_sq": "1.54: disku i arkivit \u2013 serveri ruan \u00e7do klip l\u00ebvizjeje; ekran i ri Arkivi"
 }
