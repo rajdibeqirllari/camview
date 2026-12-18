@@ -1,7 +1,8 @@
 {
- "versionCode": 53,
- "versionName": "1.52",
- "apk": "updates/CamView-53.apk",
- "size": 22624955,
- "notes": "1.52: detection pictures load in batches (busy days were 18 MB in one message)"
+ "versionCode": 54,
+ "versionName": "1.53",
+ "apk": "updates/CamView-54.apk",
+ "size": 22625699,
+ "notes": "1.53: Albanian everywhere (summaries, reports, labels, colours, alerts) and more natural wording",
+ "notes_sq": "1.53: Shqip kudo (p\u00ebrmbledhje, raporte, emra, ngjyra, njoftime) dhe fjal\u00eb m\u00eb t\u00eb natyrshme"
 }
